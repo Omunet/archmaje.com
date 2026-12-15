@@ -15,8 +15,22 @@
 .part+.part{margin-top:72px;padding-top:72px;border-top:1px solid #000}
 .part p{font-size:1.12rem;line-height:1.8;margin:0 0 18px}
 .part p:last-child{margin-bottom:0}
+.mgroups{margin-top:64px}
+.mgroup+.mgroup{margin-top:56px}
+.mgal{display:grid;gap:12px}
+.mgal.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.mgal.c4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.mgal a{display:block;aspect-ratio:4/5;overflow:hidden;line-height:0}
+.mgal img{width:100%;height:100%;object-fit:cover;object-position:center;transition:opacity .3s}
+.mgal a:hover img{opacity:.85}
+.mgal a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
 #contact .lead{max-width:720px;margin:0 auto 28px;font-size:1.12rem;line-height:1.8}
 #contact .mail{margin:26px 0 0;font-size:1.05rem;line-height:1.9}
+@media (max-width:860px){
+ .mgroups{margin-top:44px}
+ .mgroup+.mgroup{margin-top:40px}
+ .mgal.c3,.mgal.c4{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+}
 </style>
 </head>
 <body>
@@ -49,6 +63,33 @@
   <div class="rule"></div>
   <p>One-to-one lessons of one to two hours: artistic, natural, SFX, evening and party makeup.</p>
   <p>All products and tools are provided.</p>
+ </div>
+ <div class="mgroups">
+  <div class="mgroup">
+   <span class="num mono">SFX</span>
+   <div class="mgal c3">
+    <a href="../assets/img/lessons/makeup-sfx-1.webp" target="_blank" rel="noopener"><img src="../assets/img/lessons/makeup-sfx-1.webp" width="1400" height="929" loading="lazy" alt="SFX makeup by MAJE"></a>
+    <a href="../assets/img/lessons/makeup-sfx-2.webp" target="_blank" rel="noopener"><img src="../assets/img/lessons/makeup-sfx-2.webp" width="1399" height="1400" loading="lazy" alt="SFX makeup by MAJE"></a>
+    <a href="../assets/img/lessons/makeup-sfx-3.webp" target="_blank" rel="noopener"><img src="../assets/img/lessons/makeup-sfx-3.webp" width="1400" height="1400" loading="lazy" alt="SFX makeup by MAJE"></a>
+   </div>
+  </div>
+  <div class="mgroup">
+   <span class="num mono">Artistic</span>
+   <div class="mgal c4">
+    <a href="../assets/img/lessons/makeup-artistic-1.webp" target="_blank" rel="noopener"><img src="../assets/img/lessons/makeup-artistic-1.webp" width="1080" height="1080" loading="lazy" alt="Artistic makeup by MAJE"></a>
+    <a href="../assets/img/lessons/makeup-artistic-2.webp" target="_blank" rel="noopener"><img src="../assets/img/lessons/makeup-artistic-2.webp" width="1080" height="1080" loading="lazy" alt="Artistic makeup by MAJE"></a>
+    <a href="../assets/img/lessons/makeup-artistic-3.webp" target="_blank" rel="noopener"><img src="../assets/img/lessons/makeup-artistic-3.webp" width="1080" height="1080" loading="lazy" alt="Artistic makeup by MAJE"></a>
+    <a href="../assets/img/lessons/makeup-artistic-4.webp" target="_blank" rel="noopener"><img src="../assets/img/lessons/makeup-artistic-4.webp" width="1400" height="1400" loading="lazy" alt="Artistic makeup by MAJE"></a>
+   </div>
+  </div>
+  <div class="mgroup">
+   <span class="num mono">Natural &amp; evening</span>
+   <div class="mgal c3">
+    <a href="../assets/img/lessons/makeup-natural-evening-1.webp" target="_blank" rel="noopener"><img src="../assets/img/lessons/makeup-natural-evening-1.webp" width="1080" height="1350" loading="lazy" alt="Natural and evening makeup by MAJE"></a>
+    <a href="../assets/img/lessons/makeup-natural-evening-2.webp" target="_blank" rel="noopener"><img src="../assets/img/lessons/makeup-natural-evening-2.webp" width="1080" height="1080" loading="lazy" alt="Natural and evening makeup by MAJE"></a>
+    <a href="../assets/img/lessons/makeup-natural-evening-3.webp" target="_blank" rel="noopener"><img src="../assets/img/lessons/makeup-natural-evening-3.webp" width="1080" height="1080" loading="lazy" alt="Natural and evening makeup by MAJE"></a>
+   </div>
+  </div>
  </div>
 </div></section>
 <section class="dark" id="contact"><div class="wrap center">
